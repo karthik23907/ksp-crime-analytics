@@ -1,0 +1,24 @@
+CrimeSubHeadID,CrimeHeadID,CrimeHeadName,SeqID
+1,1,Murder,1
+2,1,Attempt to Murder,2
+3,1,Assault,3
+4,1,Grievous Hurt,4
+5,2,Theft,5
+6,2,Burglary,6
+7,2,Robbery,7
+8,2,Dacoity,8
+9,2,Vehicle Theft,9
+10,3,Cheating,10
+11,3,Forgery,11
+12,3,Criminal Breach of Trust,12
+13,4,Cybercrime,13
+14,4,Online Fraud,14
+15,4,Data Theft,15
+16,5,Rape,16
+17,5,Dowry Harassment,17
+18,5,Kidnapping (Minor),18
+19,5,POCSO,19
+20,6,Drug Trafficking,20
+21,6,Drug Possession,21
+22,7,Rioting,22
+23,7,Unlawful Assembly,23

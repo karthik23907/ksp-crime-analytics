@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+faker
+scikit-learn
+xgboost
+networkx
+python-louvain
+pyvis
+folium
+streamlit-folium
+matplotlib
+plotly
+sqlalchemy
+joblib

@@ -1,0 +1,31 @@
+DistrictID,DistrictName,StateID,Latitude,Longitude,Active
+1,Bengaluru Urban,1,12.9716,77.5946,1
+2,Bengaluru Rural,1,13.2846,77.69,1
+3,Mysuru,1,12.2958,76.6394,1
+4,Mangaluru,1,12.9141,74.856,1
+5,Belagavi,1,15.8497,74.4977,1
+6,Kalaburagi,1,17.3297,76.8343,1
+7,Hubballi-Dharwad,1,15.3647,75.124,1
+8,Ballari,1,15.1394,76.9214,1
+9,Vijayapura,1,16.8302,75.71,1
+10,Shivamogga,1,13.9299,75.5681,1
+11,Tumakuru,1,13.3409,77.101,1
+12,Davanagere,1,14.4644,75.9218,1
+13,Udupi,1,13.3409,74.7421,1
+14,Chikkamagaluru,1,13.3161,75.772,1
+15,Hassan,1,13.0033,76.1004,1
+16,Mandya,1,12.5218,76.8951,1
+17,Kodagu,1,12.3375,75.8069,1
+18,Chamarajanagar,1,11.9236,76.9456,1
+19,Kolar,1,13.1362,78.1296,1
+20,Chikkaballapur,1,13.4355,77.7315,1
+21,Ramanagara,1,12.7211,77.2799,1
+22,Chitradurga,1,14.2251,76.398,1
+23,Haveri,1,14.7935,75.4048,1
+24,Gadag,1,15.431,75.6355,1
+25,Koppal,1,15.3547,76.1548,1
+26,Raichur,1,16.2076,77.3463,1
+27,Yadgir,1,16.77,77.1367,1
+28,Bidar,1,17.9133,77.5301,1
+29,Uttara Kannada,1,14.7935,74.6869,1
+30,Bagalkote,1,16.1848,75.6961,1

@@ -1,0 +1,59 @@
+CourtID,CourtName,DistrictID,StateID,Active
+1,Bengaluru Urban Court-1,1,1,1
+2,Bengaluru Urban Court-2,1,1,1
+3,Bengaluru Rural Court-1,2,1,1
+4,Mysuru Court-1,3,1,1
+5,Mysuru Court-2,3,1,1
+6,Mangaluru Court-1,4,1,1
+7,Mangaluru Court-2,4,1,1
+8,Belagavi Court-1,5,1,1
+9,Belagavi Court-2,5,1,1
+10,Belagavi Court-3,5,1,1
+11,Kalaburagi Court-1,6,1,1
+12,Kalaburagi Court-2,6,1,1
+13,Hubballi-Dharwad Court-1,7,1,1
+14,Ballari Court-1,8,1,1
+15,Ballari Court-2,8,1,1
+16,Ballari Court-3,8,1,1
+17,Vijayapura Court-1,9,1,1
+18,Vijayapura Court-2,9,1,1
+19,Shivamogga Court-1,10,1,1
+20,Shivamogga Court-2,10,1,1
+21,Shivamogga Court-3,10,1,1
+22,Tumakuru Court-1,11,1,1
+23,Davanagere Court-1,12,1,1
+24,Davanagere Court-2,12,1,1
+25,Udupi Court-1,13,1,1
+26,Chikkamagaluru Court-1,14,1,1
+27,Chikkamagaluru Court-2,14,1,1
+28,Chikkamagaluru Court-3,14,1,1
+29,Hassan Court-1,15,1,1
+30,Hassan Court-2,15,1,1
+31,Mandya Court-1,16,1,1
+32,Mandya Court-2,16,1,1
+33,Mandya Court-3,16,1,1
+34,Kodagu Court-1,17,1,1
+35,Kodagu Court-2,17,1,1
+36,Kodagu Court-3,17,1,1
+37,Chamarajanagar Court-1,18,1,1
+38,Chamarajanagar Court-2,18,1,1
+39,Kolar Court-1,19,1,1
+40,Kolar Court-2,19,1,1
+41,Kolar Court-3,19,1,1
+42,Chikkaballapur Court-1,20,1,1
+43,Ramanagara Court-1,21,1,1
+44,Ramanagara Court-2,21,1,1
+45,Ramanagara Court-3,21,1,1
+46,Chitradurga Court-1,22,1,1
+47,Haveri Court-1,23,1,1
+48,Gadag Court-1,24,1,1
+49,Gadag Court-2,24,1,1
+50,Gadag Court-3,24,1,1
+51,Koppal Court-1,25,1,1
+52,Raichur Court-1,26,1,1
+53,Raichur Court-2,26,1,1
+54,Yadgir Court-1,27,1,1
+55,Bidar Court-1,28,1,1
+56,Uttara Kannada Court-1,29,1,1
+57,Bagalkote Court-1,30,1,1
+58,Bagalkote Court-2,30,1,1

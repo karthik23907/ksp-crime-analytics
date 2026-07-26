@@ -1,0 +1,88 @@
+{
+  "accuracy": 0.511,
+  "roc_auc": 0.5016,
+  "n_train": 4000,
+  "n_test": 1000,
+  "top_features": [
+    {
+      "feature": "crime_name_POCSO",
+      "importance": 0.020961759611964226
+    },
+    {
+      "feature": "crime_name_Robbery",
+      "importance": 0.017624245956540108
+    },
+    {
+      "feature": "crime_name_Data Theft",
+      "importance": 0.017103102058172226
+    },
+    {
+      "feature": "crime_name_Assault",
+      "importance": 0.017086029052734375
+    },
+    {
+      "feature": "crime_name_Cheating",
+      "importance": 0.016942299902439117
+    },
+    {
+      "feature": "district_name_Mysuru",
+      "importance": 0.0161612369120121
+    },
+    {
+      "feature": "crime_name_Dacoity",
+      "importance": 0.01600130833685398
+    },
+    {
+      "feature": "crime_head_Economic Offences",
+      "importance": 0.01591506600379944
+    },
+    {
+      "feature": "crime_name_Murder",
+      "importance": 0.015820233151316643
+    },
+    {
+      "feature": "crime_name_Vehicle Theft",
+      "importance": 0.015772288665175438
+    },
+    {
+      "feature": "crime_name_Unlawful Assembly",
+      "importance": 0.015742259100079536
+    },
+    {
+      "feature": "crime_name_Burglary",
+      "importance": 0.015573530457913876
+    },
+    {
+      "feature": "district_name_Ramanagara",
+      "importance": 0.01545704621821642
+    },
+    {
+      "feature": "crime_head_Narcotics",
+      "importance": 0.015286820940673351
+    },
+    {
+      "feature": "crime_name_Criminal Breach of Trust",
+      "importance": 0.015240570530295372
+    },
+    {
+      "feature": "district_name_Belagavi",
+      "importance": 0.015171850100159645
+    },
+    {
+      "feature": "district_name_Mangaluru",
+      "importance": 0.01512383483350277
+    },
+    {
+      "feature": "district_name_Kodagu",
+      "importance": 0.015061445534229279
+    },
+    {
+      "feature": "n_victims",
+      "importance": 0.014944637194275856
+    },
+    {
+      "feature": "district_name_Hassan",
+      "importance": 0.014593103900551796
+    }
+  ]
+}
